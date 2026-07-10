@@ -1,0 +1,12 @@
+# 忽略 generated files
+subtitles/
+*.srt
+*.log
+
+# 忽略 OS files
+.DS_Store
+Thumbs.db
+
+# 忽略 IDE files
+.vscode/
+.idea/
